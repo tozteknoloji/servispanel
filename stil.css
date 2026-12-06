@@ -1,0 +1,63 @@
+/* ServisPanel herkese açık sayfaları (9.5). Renkler DESIGN.md "Yaprak" ile aynı.
+   Dış yazı tipi yüklenmez: gizlilik sayfası ziyaretçinin bilgisini üçüncü tarafa göndermesin. */
+:root {
+  --kagit: #f4efe4;
+  --kagit-yuksek: #fbf8f1;
+  --murekkep: #16130f;
+  --soluk: #4d463c;
+  --kirmizi: #b0101a;
+  --cizgi: #cfc6b5;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --kagit: #121110;
+    --kagit-yuksek: #1b1917;
+    --murekkep: #efe8da;
+    --soluk: #ada597;
+    --kirmizi: #ff6159;
+    --cizgi: #34302a;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--kagit);
+  color: var(--murekkep);
+  font: 17px/1.55 "Archivo", "Helvetica Neue", Arial, system-ui, sans-serif;
+}
+main { max-width: 42rem; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+.ust {
+  display: flex; align-items: baseline; gap: .6rem;
+  border-bottom: 2px solid var(--murekkep);
+  padding-bottom: .6rem; margin-bottom: .4rem;
+}
+.ust a { color: inherit; text-decoration: none; font-weight: 800; font-size: 1.15rem; letter-spacing: -.01em; }
+.ust span { color: var(--kirmizi); font-weight: 800; font-size: .78rem; letter-spacing: .09em; text-transform: uppercase; }
+.delik { height: 6px; margin-bottom: 1.6rem; background: radial-gradient(circle, var(--cizgi) 2px, transparent 2.5px) 0 0 / 14px 6px repeat-x; }
+h1 { font-size: 1.85rem; line-height: 1.15; margin: 0 0 .35rem; letter-spacing: -.02em; }
+.tarih { color: var(--soluk); font-size: .9rem; margin: 0 0 1.75rem; }
+h2 {
+  font-size: .82rem; letter-spacing: .1em; text-transform: uppercase;
+  color: var(--kirmizi); margin: 2.1rem 0 .5rem;
+}
+h3 { font-size: 1.05rem; margin: 1.4rem 0 .3rem; }
+p, li { max-width: 65ch; }
+ul, ol { padding-left: 1.25rem; }
+li { margin: .3rem 0; }
+a { color: var(--kirmizi); text-underline-offset: 2px; }
+strong { font-weight: 700; }
+.kutu {
+  background: var(--kagit-yuksek); border: 1px solid var(--cizgi); border-radius: 10px;
+  padding: .9rem 1.1rem; margin: 1.25rem 0;
+}
+.kutu p { margin: .25rem 0; }
+table { width: 100%; border-collapse: collapse; margin: 1rem 0; font-size: .95rem; }
+th, td { text-align: left; vertical-align: top; padding: .55rem .5rem; border-bottom: 1px solid var(--cizgi); }
+th { font-size: .78rem; letter-spacing: .06em; text-transform: uppercase; color: var(--soluk); }
+code { font: .9em ui-monospace, Menlo, monospace; background: var(--kagit-yuksek); padding: .05em .3em; border-radius: 3px; }
+.liste { list-style: none; padding: 0; }
+.liste li { border-bottom: 1px solid var(--cizgi); padding: .8rem 0; margin: 0; }
+.liste a { font-weight: 700; font-size: 1.1rem; }
+.liste small { display: block; color: var(--soluk); }
+footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--cizgi); color: var(--soluk); font-size: .88rem; }

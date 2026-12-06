@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WhatsApp botu kurulum talimatı · ServisPanel</title>
+<meta name="description" content="ServisPanel firmalarının WhatsApp botu için Meta'da yapacağı adımlar.">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="../stil.css">
+</head>
+<body>
+<main>
+<header class="ust"><a href="../">ServisPanel</a><span>Firma kurulumu</span></header>
+<div class="delik" aria-hidden="true"></div>
+
+<h1>WhatsApp botu: Meta kurulum talimatı</h1>
+<p class="tarih">Yaklaşık 30–45 dakika sürer, bir kez yapılır. Bilgisayardan yapmanız önerilir.</p>
+
+<p>Bu adımlar, botun sizin adınıza WhatsApp'tan müşterilerinize cevap verebilmesi içindir.</p>
+<p><strong>Neden siz yapıyorsunuz?</strong> WhatsApp hattı ve mesaj ücretleri Meta tarafından doğrudan sizin hesabınıza bağlanır. Numara ve hesap sizin adınıza kalır; bizimle çalışmayı bıraksanız da numaranız sizde kalır.</p>
+
+<div class="kutu">
+  <p><strong>Başlamadan önce hazır olsun</strong></p>
+  <ul>
+    <li>Yalnızca bot için kullanılacak bir telefon numarası. Bu numara şu an WhatsApp veya WhatsApp Business uygulamasında <strong>kullanılmıyor</strong> olmalı (kullanılıyorsa önce o uygulamada hesabı silin). Numaraya SMS ya da sesli arama gelebilmeli.</li>
+    <li>Bir Facebook hesabı (Meta Business hesabı bununla açılır).</li>
+    <li>Şirket kartı. Meta yalnızca firmanın başlattığı hatırlatma gibi şablon mesajları bu karttan ücretlendirir; müşterinin size yazdığı konuşmalarda botun cevapları ücretsizdir.</li>
+  </ul>
+</div>
+
+<h2>1. Meta Business hesabı</h2>
+<ol>
+  <li><a href="https://business.facebook.com">business.facebook.com</a> adresine Facebook hesabınızla girin.</li>
+  <li>İşletme portföyünüz yoksa <strong>Hesap oluştur</strong>: işletme adı, adınız ve iş e-postanız. E-postanıza gelen onay linkine tıklayın.</li>
+</ol>
+
+<h2>2. Meta uygulaması</h2>
+<ol>
+  <li><a href="https://developers.facebook.com">developers.facebook.com</a> adresine aynı Facebook hesabıyla girin. İlk girişte "Geliştirici olarak kaydol" adımlarını tamamlayın (telefon ya da kart doğrulaması isteyebilir).</li>
+  <li>Üstten <strong>My Apps</strong>, sağdaki yeşil <strong>Create App</strong> düğmesi. "Bir uygulama oluşturun" sihirbazı açılır.</li>
+  <li><strong>Uygulama detayları:</strong> uygulama adı örneğin "Firma Adı Bot", iletişim e-postası sizin e-postanız. <strong>İleri</strong>.</li>
+  <li><strong>Kullanım durumları:</strong> listede <strong>Connect with customers through WhatsApp</strong> kutusunu işaretleyin. <strong>İleri</strong>.</li>
+  <li><strong>İşletme:</strong> 1. adımdaki işletmenizi seçin. <strong>İleri</strong>, ardından <strong>Sonraki</strong>.</li>
+  <li><strong>Genel Bakış:</strong> <strong>Uygulama Oluştur</strong>. Facebook şifrenizi yeniden isteyebilir.</li>
+</ol>
+
+<h2>3. Numarayı ekleyin</h2>
+<ol>
+  <li>Uygulama panelinde <strong>Pano</strong> sayfasındaki <strong>Customize the Connect with customers through WhatsApp use case</strong> satırına tıklayın. Soldaki menüde <strong>Step 1. Try it out</strong> ve <strong>Step 2. Production setup</strong> görünür.</li>
+  <li><strong>Step 2. Production setup</strong> sayfasında <strong>Add phone number</strong>.</li>
+  <li>Profil bilgileri: <strong>görünen ad</strong> müşterilerin göreceği addır; firma adınızla aynı ya da çok yakın olmalı (Meta onaylar). Kategori ve kısa açıklama girin.</li>
+  <li>Numarayı yazın, kodu SMS ya da sesli aramayla alıp girin.</li>
+  <li><strong>6 haneli iki adımlı doğrulama PIN'i</strong> istenirse belirleyin ve not edin. Bu PIN'i bize de ileteceksiniz.</li>
+</ol>
+
+<h2>4. Kalıcı erişim anahtarı</h2>
+<ol>
+  <li><a href="https://business.facebook.com/settings">business.facebook.com/settings</a> › <strong>Kullanıcılar › Sistem kullanıcıları</strong> › <strong>Ekle</strong>.</li>
+  <li>Ad: "ServisPanel", rol: <strong>Yönetici</strong> (Admin).</li>
+  <li>Oluşan kullanıcıyı seçin › <strong>Varlık ata</strong> (Assign assets):
+    <ul>
+      <li><strong>Uygulamalar</strong> › 2. adımdaki uygulama › <strong>Tam kontrol</strong>.</li>
+      <li><strong>WhatsApp hesapları</strong> › işletmenizin WhatsApp hesabı › <strong>Tam kontrol</strong>.</li>
+    </ul>
+  </li>
+  <li><strong>Yeni token oluştur</strong> (Generate new token): uygulama 2. adımdaki uygulama, süre <strong>Hiçbir zaman</strong> (Never), izinler <code>whatsapp_business_messaging</code> ve <code>whatsapp_business_management</code>.</li>
+  <li>Çıkan uzun anahtarı kopyalayın. <strong>Bu anahtar bir daha gösterilmez.</strong> Kaybederseniz aynı yerden yenisini oluşturursunuz.</li>
+</ol>
+
+<h2>5. Ödeme yöntemi</h2>
+<ol>
+  <li><a href="https://business.facebook.com">business.facebook.com</a> › <strong>WhatsApp Yöneticisi</strong> (WhatsApp Manager) › <strong>Ödeme yöntemleri</strong> ya da <strong>Faturalandırma</strong>.</li>
+  <li>Şirket kartınızı ekleyin.</li>
+</ol>
+
+<h2>6. Uygulamayı yayına alın</h2>
+<ol>
+  <li>Uygulama panelinde sol alttan <strong>App settings › Temel</strong>.</li>
+  <li><strong>Privacy policy URL</strong> ve <strong>User data deletion</strong> alanlarına şu linki yazın:<br><code>https://tozteknoloji.github.io/servispanel/gizlilik/</code></li>
+  <li><strong>Category</strong> olarak <strong>Mesajlaşma</strong>'yı seçin, en alttaki <strong>Save changes</strong>.</li>
+  <li>Sol menüden <strong>Yayın</strong>, sağ alttaki <strong>Yayınla</strong>. "Uygulaman başarıyla yayınlandı" yazısını görmelisiniz. Yayında olmayan uygulamaya müşteri mesajları ulaşmaz.</li>
+</ol>
+
+<h2>7. Bize gönderin</h2>
+<p>Aşağıdaki bilgileri yalnızca bize, sizinle konuştuğumuz kanaldan gönderin; başka kimseyle paylaşmayın.</p>
+<table>
+  <thead><tr><th>Bilgi</th><th>Nerede</th></tr></thead>
+  <tbody>
+    <tr><td>Phone Number ID</td><td>Step 1. Try it out ya da Step 2. Production setup, numaranın yanında</td></tr>
+    <tr><td>WABA ID</td><td>Aynı yerde "Messaging account ID"</td></tr>
+    <tr><td>App ID</td><td>App settings › Temel</td></tr>
+    <tr><td>App Secret</td><td>Aynı sayfada "App secret" › <strong>Show</strong> (Facebook şifrenizi ister)</td></tr>
+    <tr><td>Kalıcı erişim anahtarı</td><td>4. adımda kopyaladığınız token</td></tr>
+    <tr><td>6 haneli PIN</td><td>3. adımda belirlediğiniz PIN</td></tr>
+    <tr><td>Giriş e-postası</td><td>Uygulamaya hangi e-postayla gireceksiniz</td></tr>
+  </tbody>
+</table>
+<p>Gerisini biz yaparız: webhook ayarı, bot ayarları, mesaj şablonları ve deneme. Hazır olunca size uygulamanın indirme linkini ve geçici şifrenizi göndeririz.</p>
+
+<footer>Takıldığınız yerde bize yazın: <a href="mailto:muratkya244@gmail.com">muratkya244@gmail.com</a> · <a href="../destek/">Destek</a></footer>
+</main>
+</body>
+</html>

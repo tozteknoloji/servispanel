@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kişisel Verilerin İşlenmesi Aydınlatma Metni</title>
+<meta name="description" content="Servis firmasının WhatsApp hattına yazan müşteriler için KVKK aydınlatma metni.">
+<link rel="stylesheet" href="../stil.css">
+</head>
+<body>
+<main>
+<header class="ust"><a href="../">ServisPanel</a><span>Aydınlatma metni</span></header>
+<div class="delik" aria-hidden="true"></div>
+
+<h1>Kişisel Verilerin İşlenmesi Hakkında Aydınlatma Metni</h1>
+<p class="tarih">Son güncelleme: 6 Aralık 2026</p>
+
+<p>Bu metin, <strong data-firma>hizmet aldığınız servis firması</strong> ile WhatsApp üzerinden yazıştığınızda kişisel verilerinizin nasıl işlendiğini 6698 sayılı Kişisel Verilerin Korunması Kanunu'nun (KVKK) 10. maddesi uyarınca açıklar.</p>
+
+<h2>Veri sorumlusu</h2>
+<p class="kutu"><strong>Veri sorumlusu:</strong> <span data-firma>hizmet aldığınız servis firması</span></p>
+<p>Firma, WhatsApp hattını ve servis işlerini Töz Teknoloji'nin geliştirdiği ServisPanel uygulamasıyla yönetir; Töz Teknoloji verileri firma adına ve yalnızca firmanın talimatıyla işler.</p>
+
+<h2>Hangi verileriniz işlenir</h2>
+<ul>
+  <li>WhatsApp numaranız, WhatsApp profil adınız ve bize yazdığınız adınız.</li>
+  <li>Gönderdiğiniz mesajlar, fotoğraflar, sesli mesajlar ve paylaştığınız konum.</li>
+  <li>Servis adresiniz, randevu, iş, teklif, garanti ve ödeme kayıtlarınız.</li>
+  <li>İş sırasında cihazınızın ya da yapılan işin çekilen fotoğrafları.</li>
+</ul>
+
+<h2>Hangi amaçla</h2>
+<p>Verileriniz servis talebinizi almak, randevunuzu planlamak ve size hatırlatmak, işi yapmak, garanti ve teklif işlemlerini yürütmek ve sizinle iletişim kurmak amacıyla işlenir. Pazarlama amacıyla kullanılmaz ve satılmaz.</p>
+
+<h2>Hukuki sebep ve toplama yöntemi</h2>
+<p>Verileriniz, WhatsApp üzerinden yazışmanız, telefonla ya da yüz yüze verdiğiniz bilgiler ve servis sırasında oluşan kayıtlar yoluyla elektronik ortamda toplanır. Hukuki sebepler KVKK md. 5/2 (c) bir sözleşmenin kurulması veya ifası ile (f) veri sorumlusunun meşru menfaatidir.</p>
+
+<h2>Kimlere aktarılır</h2>
+<p>Verileriniz yalnızca hizmetin verilmesi için gerekli olan şu taraflarla paylaşılır:</p>
+<ul>
+  <li><strong>Töz Teknoloji</strong>: ServisPanel uygulamasını işleten veri işleyen.</li>
+  <li><strong>Meta Platforms (WhatsApp Business)</strong>: mesajların iletilmesi.</li>
+  <li><strong>Supabase</strong>: verilerin saklandığı sunucular (Frankfurt, Avrupa Birliği).</li>
+</ul>
+
+<h2>Ne kadar saklanır</h2>
+<p>WhatsApp yazışmaları firma tarafından görüntülenebilir ve müşteri kaydı silinene kadar saklanır. Firma müşteri kaydınızı sildiğinde mesajlarınız, fotoğraflarınız ve sesli mesajlarınız da silinir; şifreli yedeklerden en geç 30 gün içinde çıkar.</p>
+
+<h2>Haklarınız</h2>
+<p>KVKK md. 11 uyarınca verilerinizin işlenip işlenmediğini öğrenme, işlenmişse bilgi isteme, işlenme amacını ve amacına uygun kullanılıp kullanılmadığını öğrenme, aktarıldığı üçüncü kişileri bilme, eksik veya yanlış işlenmişse düzeltilmesini, silinmesini veya yok edilmesini isteme, bu işlemlerin aktarılan kişilere bildirilmesini isteme, otomatik sistemlerle analiz sonucu aleyhinize bir sonuç çıkmasına itiraz etme ve kanuna aykırı işleme nedeniyle zarara uğrarsanız zararın giderilmesini talep etme haklarına sahipsiniz.</p>
+<p>Talebinizi, firmanın size yazdığı WhatsApp hattından yazarak iletebilirsiniz. Firmadan mesaj almak istemiyorsanız bunu da aynı hattan bildirebilirsiniz.</p>
+
+<div class="kutu">
+  <p>ServisPanel uygulamasıyla ilgili sorularınız için: <a href="mailto:muratkya244@gmail.com">muratkya244@gmail.com</a> · Instagram <a href="https://www.instagram.com/tozteknoloji/">@tozteknoloji</a></p>
+  <p>Uygulamanın tam gizlilik politikası: <a href="../gizlilik/">Gizlilik Politikası</a></p>
+</div>
+
+<footer>Bu sayfa ServisPanel kullanan servis firmaları adına Töz Teknoloji tarafından yayınlanır.</footer>
+</main>
+<script>
+  // Bot linki firma adını taşır: …/aydinlatma/?firma=Y%C4%B1ld%C4%B1z%20Klima
+  // Ad yalnızca düz metin olarak yazılır (HTML olarak yorumlanmaz).
+  (function () {
+    var ad = (new URLSearchParams(location.search).get("firma") || "").replace(/\s+/g, " ").trim().slice(0, 80);
+    if (!ad) return;
+    document.querySelectorAll("[data-firma]").forEach(function (e) { e.textContent = ad; });
+    document.title = ad + " · Aydınlatma Metni";
+  })();
+</script>
+</body>
+</html>
