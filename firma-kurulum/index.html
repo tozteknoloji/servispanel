@@ -22,11 +22,22 @@
 <div class="kutu">
   <p><strong>Başlamadan önce hazır olsun</strong></p>
   <ul>
-    <li>Yalnızca bot için kullanılacak bir telefon numarası. Bu numara şu an WhatsApp veya WhatsApp Business uygulamasında <strong>kullanılmıyor</strong> olmalı (kullanılıyorsa önce o uygulamada hesabı silin). Numaraya SMS ya da sesli arama gelebilmeli.</li>
+    <li>Yalnızca bot için kullanılacak bir telefon numarası. Bu numara şu an WhatsApp veya WhatsApp Business uygulamasında <strong>kullanılmıyor</strong> olmalı (kullanılıyorsa önce o uygulamada hesabı silin). Numaraya SMS ya da sesli arama gelebilmeli. Böyle bir numaranız yoksa aşağıdaki "Numaranız yoksa" bölümüne bakın.</li>
     <li>Bir Facebook hesabı (Meta Business hesabı bununla açılır).</li>
-    <li>Şirket kartı. Meta yalnızca firmanın başlattığı hatırlatma gibi şablon mesajları bu karttan ücretlendirir; müşterinin size yazdığı konuşmalarda botun cevapları ücretsizdir.</li>
+    <li>Firmanızın internet sitesi ya da Instagram/Facebook sayfası adresi (Meta zorunlu tutuyor; site yoksa Google Haritalar'daki işletme kaydınızın bağlantısı da olur).</li>
+    <li>Şirket kartı ve vergi levhası bilgileri (fatura adı ve adresi). Meta yalnızca firmanın başlattığı hatırlatma gibi şablon mesajları bu karttan ücretlendirir; müşterinin size yazdığı konuşmalarda botun cevapları ücretsizdir.</li>
   </ul>
 </div>
+
+<h2>Numaranız yoksa: internetten sabit numara</h2>
+<p>En kolay ve ucuz yol, Netgsm'den şehrinizin alan kodlu bir sabit numara (örneğin 0312, 0232) almaktır. Yıllık 249 TL'dir (vergiler dahil, Aralık 2026). Bu numaraya SMS gelmez; WhatsApp doğrulaması sesli aramayla yapılır (3. adımda anlatılıyor).</p>
+<ol>
+  <li><a href="https://www.netgsm.com.tr/uyelik">netgsm.com.tr/uyelik</a> › <strong>Sabit Telefon (0850, 0212, 0312 vb. Numara / VoIP)</strong> › <strong>Yeni Abonelik</strong>. "WhatsApp (OTP, Bilgilendirme, Pazarlama)" ve "Netsipp" seçeneklerini seçmeyin; bunlar bot için gerekmez ve ayrıca ücretlidir.</li>
+  <li>Formda numara seçerken firmanızın bulunduğu ilin alan kodunu seçin. Sıradan bir numara seçin: "akılda kalan" numaralarda sepete ayrıca <strong>Özel Numara Ücreti</strong> (330 TL) eklenir.</li>
+  <li>Sepette görünen hediye SMS'ler numaraya SMS <em>gelmesi</em> değil, SMS <em>gönderme</em> hakkıdır. <strong>E-İmza</strong> ek hizmetini eklemeyin (yalnızca SMS göndermek için gerekir). Dakika paketi de gerekmez.</li>
+  <li>Belgeler: şahıs işletmesinde vergi levhası ve online imzalanan abonelik sözleşmesi; limited ve anonim şirkette ek olarak imza sirküleri ve ticaret sicil tasdiknamesi.</li>
+  <li>Numara açılınca Netgsm hesabınıza biraz kredi yükleyin. Doğrulama araması cep telefonunuza yönlendirilir ve bu yönlendirme birkaç kuruş tutar; bakiye sıfırsa arama gelmez.</li>
+</ol>
 
 <h2>1. Meta Business hesabı</h2>
 <ol>
@@ -39,18 +50,35 @@
   <li><a href="https://developers.facebook.com">developers.facebook.com</a> adresine aynı Facebook hesabıyla girin. İlk girişte "Geliştirici olarak kaydol" adımlarını tamamlayın (telefon ya da kart doğrulaması isteyebilir).</li>
   <li>Üstten <strong>My Apps</strong>, sağdaki yeşil <strong>Create App</strong> düğmesi. "Bir uygulama oluşturun" sihirbazı açılır.</li>
   <li><strong>Uygulama detayları:</strong> uygulama adı örneğin "Firma Adı Bot", iletişim e-postası sizin e-postanız. <strong>İleri</strong>.</li>
-  <li><strong>Kullanım durumları:</strong> listede <strong>Connect with customers through WhatsApp</strong> kutusunu işaretleyin. <strong>İleri</strong>.</li>
+  <li><strong>Kullanım durumları:</strong> listede <strong>Connect with customers through WhatsApp</strong> (Türkçe arayüzde "Müşterilerle WhatsApp üzerinden bağlantı kurma") kutusunu işaretleyin. <strong>İleri</strong>.</li>
   <li><strong>İşletme:</strong> 1. adımdaki işletmenizi seçin. <strong>İleri</strong>, ardından <strong>Sonraki</strong>.</li>
   <li><strong>Genel Bakış:</strong> <strong>Uygulama Oluştur</strong>. Facebook şifrenizi yeniden isteyebilir.</li>
 </ol>
 
 <h2>3. Numarayı ekleyin</h2>
 <ol>
-  <li>Uygulama panelinde <strong>Pano</strong> sayfasındaki <strong>Customize the Connect with customers through WhatsApp use case</strong> satırına tıklayın. Soldaki menüde <strong>Step 1. Try it out</strong> ve <strong>Step 2. Production setup</strong> görünür.</li>
-  <li><strong>Step 2. Production setup</strong> sayfasında <strong>Add phone number</strong>.</li>
-  <li>Profil bilgileri: <strong>görünen ad</strong> müşterilerin göreceği addır; firma adınızla aynı ya da çok yakın olmalı (Meta onaylar). Kategori ve kısa açıklama girin.</li>
-  <li>Numarayı yazın, kodu SMS ya da sesli aramayla alıp girin.</li>
-  <li><strong>6 haneli iki adımlı doğrulama PIN'i</strong> istenirse belirleyin ve not edin. Bu PIN'i bize de ileteceksiniz.</li>
+  <li>Uygulama panelinde sol menüden <strong>Kullanım durumları</strong> › <strong>Müşterilerle WhatsApp üzerinden bağlantı kurma</strong> › <strong>Customize</strong> (Pano sayfasındaki "Customize the Connect with customers through WhatsApp use case" satırı da aynı yere açılır). Soldaki menüde <strong>Step 1. Try it out</strong> ve <strong>Step 2. Production setup</strong> görünür.</li>
+  <li><strong>Step 2. Production setup</strong> sayfasında <strong>Register your WhatsApp phone number</strong> bölümündeki <strong>Add phone number</strong>.</li>
+  <li><strong>Add your WhatsApp phone number</strong> penceresi: <strong>Enter a new phone number</strong>, ülke <strong>TR +90</strong>, numaranızı başında 0 olmadan yazın. <strong>Choose how you would like to verify your number</strong> altında:
+    <ul>
+      <li>Cep numarasıysa <strong>Text message</strong> (kod SMS ile gelir).</li>
+      <li>Sabit numaraysa (Netgsm vb.) <strong>Phone call</strong>. Sabit numaraya SMS gelmez.</li>
+    </ul>
+    Henüz <strong>Next</strong>'e basmayın; sabit numarada önce aşağıdaki yönlendirmeyi açın.</li>
+  <li><strong>Yalnızca Netgsm sabit numarada:</strong> Netgsm'e giriş yapın › <strong>Online İşlemler</strong> › <strong>Netgsm Numaramı WhatsApp Hattı Olarak Kullanmak İstiyorum</strong> › <strong>Devam Et</strong> › cep numaranızı yazın › <strong>Aramayı Yönlendir</strong> › <strong>Evet, Yönlendir</strong>. Yönlendirme <strong>5 dakika</strong> açık kalır; hemen sonraki adıma geçin.</li>
+  <li>Meta'da <strong>Next</strong>. Kod SMS ile gelir ya da cep telefonunuz yurt dışı bir numaradan aranır ve 6 haneli kod sesli okunur (İngilizce olabilir, birkaç kez tekrarlanır). Kodu girin. Arama gelmezse yönlendirmenin süresi dolmuş olabilir: yönlendirmeyi yeniden açıp kodu tekrar isteyin; art arda çok istemeyin, Meta bir süre bekletebilir.</li>
+  <li><strong>Enter business information for new assets</strong> penceresi:
+    <ul>
+      <li><strong>Name:</strong> müşterilerin WhatsApp'ta göreceği addır; firma adınızla aynı olmalı (Meta onaylar).</li>
+      <li><strong>Category:</strong> <strong>Professional Services</strong>.</li>
+      <li><strong>Country:</strong> <strong>Turkey</strong>.</li>
+      <li><strong>Website:</strong> zorunlu; boş bırakılırsa <strong>Next</strong> açılmaz. Siteniz yoksa Instagram/Facebook sayfanızın ya da Google Haritalar işletme kaydınızın bağlantısını yazın (<code>https://</code> ile başlayan).</li>
+      <li><strong>Time zone:</strong> (GMT+03:00) Europe/Istanbul.</li>
+      <li><strong>Show more options</strong> › <strong>Business description</strong> isteğe bağlı, örneğin "Uydu, kamera ve alarm sistemleri kurulum ve teknik servis."</li>
+    </ul>
+  </li>
+  <li>Bitince <strong>Register your WhatsApp phone number</strong> bölümünde numaranızın yanında yeşil <strong>Registered</strong> yazar. Aynı sayfadaki <strong>Configure Webhooks</strong> alanlarına ve <strong>Subscribe webhooks</strong> anahtarına dokunmayın; onları biz ayarlarız.</li>
+  <li><strong>6 haneli iki adımlı doğrulama PIN'i</strong> sorulursa belirleyin ve not edin. Sorulmadıysa sorun değil.</li>
 </ol>
 
 <h2>4. Kalıcı erişim anahtarı</h2>
@@ -60,25 +88,39 @@
   <li>Oluşan kullanıcıyı seçin › <strong>Varlık ata</strong> (Assign assets):
     <ul>
       <li><strong>Uygulamalar</strong> › 2. adımdaki uygulama › <strong>Tam kontrol</strong>.</li>
-      <li><strong>WhatsApp hesapları</strong> › işletmenizin WhatsApp hesabı › <strong>Tam kontrol</strong>.</li>
+      <li><strong>WhatsApp hesapları</strong> › işletmenizin WhatsApp hesabı › <strong>Tam kontrol</strong>. Bunu atlamayın; yalnızca uygulama atanırsa bot numaranıza erişemez.</li>
     </ul>
   </li>
   <li><strong>Yeni token oluştur</strong> (Generate new token): uygulama 2. adımdaki uygulama, süre <strong>Hiçbir zaman</strong> (Never), izinler <code>whatsapp_business_messaging</code> ve <code>whatsapp_business_management</code>.</li>
-  <li>Çıkan uzun anahtarı kopyalayın. <strong>Bu anahtar bir daha gösterilmez.</strong> Kaybederseniz aynı yerden yenisini oluşturursunuz.</li>
+  <li>Çıkan uzun anahtarı kopyalayıp şifre yöneticinize kaydedin. <strong>Bu anahtar bir daha gösterilmez.</strong> Kaybederseniz aynı yerden yenisini oluşturursunuz.</li>
 </ol>
 
 <h2>5. Ödeme yöntemi</h2>
 <ol>
-  <li><a href="https://business.facebook.com">business.facebook.com</a> › <strong>WhatsApp Yöneticisi</strong> (WhatsApp Manager) › <strong>Ödeme yöntemleri</strong> ya da <strong>Faturalandırma</strong>.</li>
-  <li>Şirket kartınızı ekleyin.</li>
+  <li>3. adımdaki <strong>Step 2. Production setup</strong> sayfasında <strong>Add payment to send business-initiated messages</strong> satırını açın › <strong>Add payment method</strong>.</li>
+  <li><strong>Add payment information</strong>: Country/region <strong>Türkiye</strong>, saat dilimi <strong>İstanbul (GMT+03:00)</strong>. Para birimi listesinde Türk lirası yoktur: <strong>Amerikan Doları</strong> seçin. Ülke ve para birimi sonradan değiştirilemez.</li>
+  <li><strong>Tax Information</strong>:
+    <ul>
+      <li><strong>Business name</strong> ve <strong>Business address</strong>: vergi levhanızdaki gibi (City or town: ilçe, State: il). Faturada görünür, müşteriler görmez.</li>
+      <li><strong>KDV Kodu</strong>: boş bırakın; Meta faturaya KDV ekler. Numara girerseniz KDV'yi sizin beyan etmeniz gerekir, mali müşavirinize danışmadan girmeyin.</li>
+      <li><strong>Business purpose</strong>: "Yes, I am purchasing WhatsApp Business services for business purposes". <strong>PO Number</strong>: boş.</li>
+    </ul>
+  </li>
+  <li>Şirket kartınızı ekleyin. Satırın yanında <strong>Payment added</strong> yazmalı.</li>
 </ol>
+<p>Ne kadar tutar? Müşteriye verilen cevaplar ücretsizdir (numara başına ayda 1.000 servis mesajı ücretsiz; müşteri son 24 saatte yazdıysa hatırlatmalar da ücretsiz). Ücret yalnızca 24 saati geçmiş müşterilere giden bilgilendirme mesajlarından çıkar, tanesi birkaç kuruştur; küçük bir serviste ayda genelde birkaç on lirayı geçmez.</p>
 
 <h2>6. Uygulamayı yayına alın</h2>
 <ol>
-  <li>Uygulama panelinde sol alttan <strong>App settings › Temel</strong>.</li>
-  <li><strong>Privacy policy URL</strong> ve <strong>User data deletion</strong> alanlarına şu linki yazın:<br><code>https://tozteknoloji.github.io/servispanel/gizlilik/</code></li>
-  <li><strong>Category</strong> olarak <strong>Mesajlaşma</strong>'yı seçin, en alttaki <strong>Save changes</strong>.</li>
-  <li>Sol menüden <strong>Yayın</strong>, sağ alttaki <strong>Yayınla</strong>. "Uygulaman başarıyla yayınlandı" yazısını görmelisiniz. Yayında olmayan uygulamaya müşteri mesajları ulaşmaz.</li>
+  <li>Uygulama panelinde sol menüden <strong>Yayın</strong> (yanında "Unpublished" yazar).</li>
+  <li><strong>Privacy policy URL</strong> eksik görünür: sağdaki <strong>Go to app settings</strong>. Açılan <strong>App settings › Temel</strong> sayfasında:
+    <ul>
+      <li><strong>Privacy policy URL</strong> ve <strong>User data deletion</strong> alanlarına: <code>https://tozteknoloji.github.io/servispanel/gizlilik/</code></li>
+      <li><strong>Category</strong>: <strong>Mesajlaşma</strong>. En alttaki <strong>Save changes</strong>.</li>
+    </ul>
+  </li>
+  <li>Yeniden <strong>Yayın</strong> › <strong>Yayınla</strong>. Sol menüde <strong>Published</strong> yazmalı. Sağ altta çıkan <strong>Unpublish</strong> düğmesine basmayın: yayında olmayan uygulamaya müşteri mesajları ulaşmaz.</li>
+  <li>Sol menüde "Facebook Login for Business" diye bir satır görebilirsiniz; Meta kendisi ekler, dokunmayın.</li>
 </ol>
 
 <h2>7. Bize gönderin</h2>
@@ -86,16 +128,16 @@
 <table>
   <thead><tr><th>Bilgi</th><th>Nerede</th></tr></thead>
   <tbody>
-    <tr><td>Phone Number ID</td><td>Step 1. Try it out ya da Step 2. Production setup, numaranın yanında</td></tr>
-    <tr><td>WABA ID</td><td>Aynı yerde "Messaging account ID"</td></tr>
-    <tr><td>App ID</td><td>App settings › Temel</td></tr>
+    <tr><td>Phone Number ID</td><td><strong>Step 2. Production setup</strong> › <strong>Register your WhatsApp phone number</strong>: numaranızın hemen altında "Phone Number ID"</td></tr>
+    <tr><td>WABA ID</td><td>Aynı kutuda işletme adınızın altında "Messaging Account ID" (Business ayarlarındaki sayfa adresinde görünen <code>selected_asset_id</code> bu değildir)</td></tr>
+    <tr><td>App ID</td><td>App settings › Temel › "App ID" (tarayıcı adresinde <code>/apps/</code> sonrasındaki sayı da aynıdır)</td></tr>
     <tr><td>App Secret</td><td>Aynı sayfada "App secret" › <strong>Show</strong> (Facebook şifrenizi ister)</td></tr>
     <tr><td>Kalıcı erişim anahtarı</td><td>4. adımda kopyaladığınız token</td></tr>
-    <tr><td>6 haneli PIN</td><td>3. adımda belirlediğiniz PIN</td></tr>
+    <tr><td>6 haneli PIN</td><td>3. adımda sorulduysa belirlediğiniz PIN; sorulmadıysa gerekmez</td></tr>
     <tr><td>Giriş e-postası</td><td>Uygulamaya hangi e-postayla gireceksiniz</td></tr>
   </tbody>
 </table>
-<p>Gerisini biz yaparız: webhook ayarı, bot ayarları, mesaj şablonları ve deneme. Hazır olunca size uygulamanın indirme linkini ve geçici şifrenizi göndeririz.</p>
+<p>Gerisini biz yaparız: webhook ayarı, bot ayarları, mesaj şablonları ve deneme. Mesaj şablonları Meta onayından geçer (genelde dakikalar, en fazla 24 saat); bu sürede bot müşterilere cevap verir, yalnızca hatırlatma gibi firmanın başlattığı mesajlar onayı bekler. Hazır olunca size uygulamanın indirme linkini ve geçici şifrenizi göndeririz.</p>
 
 <footer>Takıldığınız yerde bize yazın: <a href="mailto:muratkya244@gmail.com">muratkya244@gmail.com</a> · <a href="../destek/">Destek</a></footer>
 </main>
