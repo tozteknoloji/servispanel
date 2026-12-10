@@ -61,3 +61,9 @@ code { font: .9em ui-monospace, Menlo, monospace; background: var(--kagit-yuksek
 .liste a { font-weight: 700; font-size: 1.1rem; }
 .liste small { display: block; color: var(--soluk); }
 footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--cizgi); color: var(--soluk); font-size: .88rem; }
+
+/* Kurulum talimatındaki ekran görüntüleri */
+.ekran { margin: .75rem 0 1.25rem; }
+.ekran img { display: block; max-width: 100%; height: auto; border: 1px solid var(--cizgi); border-radius: 6px; }
+.ekran.dar img { max-width: 320px; }
+.ekran figcaption { font-size: .85rem; color: var(--soluk); margin-top: .35rem; max-width: 65ch; }
